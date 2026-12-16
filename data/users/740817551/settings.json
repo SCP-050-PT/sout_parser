@@ -1,0 +1,8 @@
+{
+  "date_from": "31.03.2026",
+  "date_to": "30.04.2026",
+  "price_from": 0,
+  "price_to": 1000000000,
+  "notifications_enabled": true,
+  "search_mode": "updates"
+}
